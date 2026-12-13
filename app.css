@@ -84,3 +84,19 @@ body.idx .stamp { border-radius: 0 0 10px 10px; }
 .idxcard { display: block; background: #fff; border: 1px solid #E2E8F0; border-radius: 14px; padding: 14px 16px; margin-top: 10px; }
 .idxcard .t { display: block; font-weight: 700; font-size: 15px; color: #0F766E; }
 .idxcard .d { display: block; font-size: 12.5px; color: #64748B; margin-top: 3px; line-height: 1.6; }
+
+body.guide { width: auto; max-width: 940px; margin: 0 auto; background: #F5F6F8; padding-bottom: 40px; }
+.gwrap { padding: 0 18px; }
+.gh1 { font-size: 26px; font-weight: 800; color: #0F172A; margin: 18px 0 4px; }
+.gsub { font-size: 13px; color: #475569; line-height: 1.7; margin-bottom: 16px; }
+.gcard { background: #fff; border: 1px solid #E6EAF0; border-radius: 14px; padding: 16px 18px; margin-bottom: 14px; }
+.gstep { border-top: 1px solid #EEF1F5; padding-top: 12px; margin-top: 12px; }
+.gstep:first-child { border-top: 0; margin-top: 0; padding-top: 0; }
+.gst { font-size: 16px; font-weight: 800; color: #0F172A; }
+.gli { font-size: 13.5px; color: #475569; padding: 3px 18px 0 0; position: relative; }
+.gli:before { content: '•'; position: absolute; right: 4px; color: #94A3B8; }
+.gs2 { width: 100%; height: auto; display: block; margin: 10px 0 2px; border: 1px solid #E6EAF0; border-radius: 10px; }
+.mn a { color: inherit; text-decoration: none; border-bottom: 1px dashed #94A3B8; }
+.glink { font-size: 11.5px; font-weight: 700; color: #0D9488; text-decoration: none; margin-right: auto; }
+.idxh { font-size: 18px; font-weight: 800; margin: 26px 0 2px; color: #0F172A; }
+.gback { display: inline-block; margin: 14px 0 0; font-size: 12.5px; font-weight: 700; color: #0D9488; text-decoration: none; }
