@@ -1,4 +1,4 @@
-@font-face { font-family: Cairo; src: url('Cairo.ttf') format('truetype'); font-weight: 200 1000; font-display: block; }
+@font-face { font-family: Cairo; src: url('Cairo.ttf') format('truetype'); font-weight: 200 1000; font-display: swap; }
 * { box-sizing: border-box; -webkit-font-smoothing: antialiased; }
 body { margin: 0; width: 412px; background: #0F172A; font-family: Cairo, sans-serif; color: #0F172A; }
 .stamp { background: #0F172A; color: #E2E8F0; font-size: 10.5px; line-height: 1.6; padding: 7px 12px; text-align: center; direction: rtl; }
